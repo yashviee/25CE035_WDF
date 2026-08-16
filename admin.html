@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - Admin</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <div class="logo">
+            <h1>StudentHub</h1>
+        </div>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="dashboard.html">Dashboard</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="admin.html" class="active">Admin</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main-content">
+
+        <section class="page-title">
+            <h2>Admin Dashboard</h2>
+            <p>Manage student portal information and activities.</p>
+        </section>
+
+        <section class="admin-section" aria-labelledby="management-title">
+
+            <h2 id="management-title">Management</h2>
+
+            <div class="card-container">
+
+                <article class="admin-card">
+                    <h3>Students</h3>
+                    <p>View and manage registered students.</p>
+                    <a href="profile.html">View Students</a>
+                </article>
+
+                <article class="admin-card">
+                    <h3>Events</h3>
+                    <p>Add and manage upcoming student events.</p>
+                    <a href="events.html">Manage Events</a>
+                </article>
+
+                <article class="admin-card">
+                    <h3>Feedback</h3>
+                    <p>Review feedback submitted by students.</p>
+                    <a href="feedback.html">View Feedback</a>
+                </article>
+
+            </div>
+
+        </section>
+
+        <section class="summary" aria-labelledby="summary-title">
+
+            <h2 id="summary-title">Portal Summary</h2>
+
+            <div class="summary-container">
+
+                <div class="summary-box">
+                    <h3>120</h3>
+                    <p>Students</p>
+                </div>
+
+                <div class="summary-box">
+                    <h3>8</h3>
+                    <p>Events</p>
+                </div>
+
+                <div class="summary-box">
+                    <h3>15</h3>
+                    <p>Feedback</p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 StudentHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

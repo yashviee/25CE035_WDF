@@ -1,0 +1,160 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f1ea;
+    color: #252525;
+}
+
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 10px;
+    background-color: #252525;
+    color: white;
+    padding: 8px 12px;
+    text-decoration: none;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+header {
+    background-color: #252525;
+    color: white;
+    padding: 18px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 26px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #d6b36a;
+}
+
+main {
+    padding: 20px;
+}
+
+.timetable-box {
+    background-color: white;
+    border: 1px solid #ddd5c8;
+    border-radius: 6px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px #d8d2c8;
+}
+
+.box-heading {
+    background-color: #e8e0d2;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #d5cbbd;
+}
+
+.box-heading h2 {
+    font-size: 21px;
+    font-weight: normal;
+}
+
+.box-heading span {
+    color: #6b5435;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.table-container {
+    padding: 15px;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    position: absolute;
+    left: -9999px;
+}
+
+th {
+    background-color: #252525;
+    color: white;
+    padding: 13px;
+    text-align: left;
+    font-size: 13px;
+}
+
+tbody th {
+    background-color: #6b5435;
+}
+
+td {
+    padding: 14px;
+    border: 1px solid #ddd5c8;
+    font-size: 13px;
+}
+
+tbody tr:nth-child(even) td {
+    background-color: #faf8f4;
+}
+
+tbody tr:hover td {
+    background-color: #e8e0d2;
+}
+
+.break {
+    text-align: center;
+    color: #6b5435;
+    font-weight: bold;
+    background-color: #e8e0d2 !important;
+}
+
+.notice {
+    background-color: #e8e0d2;
+    padding: 18px 20px;
+    margin-top: 20px;
+    border-radius: 6px;
+}
+
+.notice h2 {
+    color: #6b5435;
+    margin-bottom: 5px;
+    font-size: 19px;
+}
+
+.notice p {
+    font-size: 14px;
+}
+
+footer {
+    background-color: #252525;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
