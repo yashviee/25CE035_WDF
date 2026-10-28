@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - Dashboard</title>
+    <link rel="stylesheet" href="css/dashboard.css">
+</head>
+
+<body>
+
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <header>
+        <div class="logo">
+            <h1>StudentHub</h1>
+        </div>
+
+        <nav aria-label="Main Navigation">
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="dashboard.html" class="active">Dashboard</a></li>
+                <li><a href="events.html">Events</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="faq.html">FAQ</a></li>
+                <li><a href="feedback.html">Feedback</a></li>
+                <li><a href="login.html">Logout</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <main id="main-content">
+
+        <section class="dashboard-grid" aria-label="Student Dashboard">
+
+            <!-- Time Table -->
+            <article class="dashboard-card">
+
+                <div class="card-heading">
+                    <h2>📅 Time Table</h2>
+                    <a href="timetable.html">View</a>
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+                        <caption>Today's timetable</caption>
+
+                        <thead>
+                            <tr>
+                                <th>Time</th>
+                                <th>Faculty</th>
+                                <th>Course</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>09:00 AM</td>
+                                <td>Dr. Patel</td>
+                                <td>Data Structures</td>
+                                <td>Scheduled</td>
+                            </tr>
+
+                            <tr>
+                                <td>10:00 AM</td>
+                                <td>Prof. Shah</td>
+                                <td>Web Development</td>
+                                <td>Scheduled</td>
+                            </tr>
+
+                            <tr>
+                                <td>11:00 AM</td>
+                                <td>Dr. Mehta</td>
+                                <td>Database</td>
+                                <td>Scheduled</td>
+                            </tr>
+
+                            <tr>
+                                <td>01:00 PM</td>
+                                <td>Prof. Joshi</td>
+                                <td>Networks</td>
+                                <td>Scheduled</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </article>
+
+
+            <!-- Attendance -->
+            <article class="dashboard-card">
+
+                <div class="card-heading">
+                    <h2>📊 Lecture Gross Attendance</h2>
+                    <span>Overview</span>
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+                        <caption>Lecture attendance details</caption>
+
+                        <thead>
+                            <tr>
+                                <th>Course</th>
+                                <th>Class Type</th>
+                                <th>Present / Total</th>
+                                <th>Percentage</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Data Structures</td>
+                                <td>Lecture</td>
+                                <td>42 / 45</td>
+                                <td>93%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Web Development</td>
+                                <td>Lecture</td>
+                                <td>38 / 42</td>
+                                <td>90%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Database</td>
+                                <td>Lecture</td>
+                                <td>40 / 44</td>
+                                <td>91%</td>
+                            </tr>
+
+                            <tr>
+                                <td>Computer Networks</td>
+                                <td>Lecture</td>
+                                <td>35 / 40</td>
+                                <td>88%</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </article>
+
+
+            <!-- Fees -->
+            <article class="dashboard-card">
+
+                <div class="card-heading">
+                    <h2>₹ Fees Details</h2>
+                    <span>Current</span>
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+                        <caption>Student fee details</caption>
+
+                        <thead>
+                            <tr>
+                                <th>Date</th>
+                                <th>Time</th>
+                                <th>Details</th>
+                                <th>Amount</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>10 Aug</td>
+                                <td>10:00 AM</td>
+                                <td>Semester Fees</td>
+                                <td>₹25,000</td>
+                            </tr>
+
+                            <tr>
+                                <td>12 Aug</td>
+                                <td>11:30 AM</td>
+                                <td>Exam Fees</td>
+                                <td>₹1,500</td>
+                            </tr>
+
+                            <tr>
+                                <td>15 Aug</td>
+                                <td>09:30 AM</td>
+                                <td>Library Fees</td>
+                                <td>₹500</td>
+                            </tr>
+
+                            <tr>
+                                <td>18 Aug</td>
+                                <td>10:30 AM</td>
+                                <td>Activity Fees</td>
+                                <td>₹800</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </article>
+
+
+            <!-- Result -->
+            <article class="dashboard-card">
+
+                <div class="card-heading">
+                    <h2>🎓 University Result</h2>
+                    <a href="result.html">View</a>
+                </div>
+
+                <div class="table-container">
+
+                    <table>
+                        <caption>University result summary</caption>
+
+                        <thead>
+                            <tr>
+                                <th>Month / Year</th>
+                                <th>Total Credit</th>
+                                <th>Credits Earned</th>
+                                <th>SGPA</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>May 2026</td>
+                                <td>24</td>
+                                <td>24</td>
+                                <td>8.00</td>
+                            </tr>
+
+                            <tr>
+                                <td>Dec 2025</td>
+                                <td>24</td>
+                                <td>22</td>
+                                <td>7.83</td>
+                            </tr>
+
+                            <tr>
+                                <td>May 2025</td>
+                                <td>22</td>
+                                <td>22</td>
+                                <td>8.20</td>
+                            </tr>
+
+                            <tr>
+                                <td>Dec 2024</td>
+                                <td>22</td>
+                                <td>21</td>
+                                <td>7.90</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+        <p>&copy; 2026 StudentHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

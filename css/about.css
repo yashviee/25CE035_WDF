@@ -1,0 +1,120 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f6ff;
+    color: #17365d;
+    line-height: 1.6;
+}
+
+/* Skip Link */
+.skip-link {
+    position: absolute;
+    left: -999px;
+    top: 10px;
+    background-color: #17365d;
+    color: white;
+    padding: 8px 12px;
+}
+
+.skip-link:focus {
+    left: 10px;
+}
+
+/* Header */
+header {
+    background-color: #17365d;
+    color: white;
+    padding: 18px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    font-size: 26px;
+}
+
+/* Navigation */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+nav a:hover,
+nav a.active {
+    color: #9bc9ff;
+}
+
+/* Main */
+main {
+    max-width: 1000px;
+    margin: auto;
+    padding: 45px 25px;
+}
+
+/* Page Title */
+.page-title {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.page-title h2 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+/* About Content */
+.about-content {
+    display: flex;
+    gap: 25px;
+}
+
+.about-box {
+    background-color: white;
+    padding: 30px;
+    flex: 1;
+    border: 1px solid #d5e2f5;
+    border-radius: 8px;
+}
+
+.about-box h2 {
+    color: #2458a6;
+    margin-bottom: 15px;
+}
+
+.about-box p {
+    margin-bottom: 15px;
+}
+
+/* Mission */
+.mission {
+    background-color: #e2edff;
+    padding: 25px;
+    margin-top: 30px;
+    border-radius: 8px;
+}
+
+.mission h2 {
+    margin-bottom: 8px;
+}
+
+/* Footer */
+footer {
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 20px;
+}
